@@ -11,6 +11,8 @@ Inspired by an Italian classic Super Mario Bros, but with some magic of prank.
 * Francesco Bassigniana
 * Irene Gabutti
 * Karni Shekhawat
+##### Map and texture ideas 
 
+#
 #### We will like to thank you the I.I.T of Genova and our school ITIS Mario Delpozzo 
 #### for giving us the tools and for this opportunity. 
