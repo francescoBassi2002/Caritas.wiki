@@ -1,4 +1,4 @@
-# Home Project (Compiti-In-Movimento)
+* # Home Project (Compiti-In-Movimento)
 
 ## The Idea 
 
@@ -12,9 +12,10 @@ Inspired by an Italian classic Super Mario Bros, but with some magic of prank.
 * Irene Gabutti
 * Karni Shekhawat
 ##### Map and texture ideas 
+![](https://github.com/francescoBassi2002/Caritas/blob/master/IMG/outline.jpg)
+######### This is a basic idea of what the game will look like.
+######### We are going to add more maps and difficulty to the lvls. 
 
-`<img src="https://github.com/francescoBassi2002/Caritas/blob/master/IMG/collage.png">`
-![map](https://github.com/francescoBassi2002/Caritas/blob/master/IMG/collage.png)
 
 #
 #### We will like to thank you the I.I.T of Genova and our school ITIS Mario Delpozzo 
