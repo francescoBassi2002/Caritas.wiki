@@ -13,6 +13,16 @@ Inspired by an Italian classic Super Mario Bros, but with some magic of prank.
 * Karni Shekhawat
 ##### Map and texture ideas 
 ![](https://github.com/francescoBassi2002/Caritas/blob/master/IMG/outline.jpg)
+- [x] Character
+- [x] Start Screen
+- [x] Movements
+- [x] Instructions
+- [x] Music
+- [ ] Collision
+- [ ] Levels
+- [ ] Upgrades
+ 
+
 
 ###### This is a basic idea of what the game will look like.
 ###### We are going to add more maps and difficulty to the lvls. 
